@@ -1,0 +1,1 @@
+This dataset is subject to the copyright of the respective parties who answered  questions of the [Wahl-O-Mat](https://www.wahl-o-mat.de/). No copyright is claimed by the contributors of this repository nor is any license applied.

@@ -1,0 +1,4 @@
+# Output
+- data
+- plots
+- tables
