@@ -24,18 +24,17 @@ We construct an **extremism score** for all WoM party statements using a languag
 
 We measure the degrees of extremism of a party's statements and compare them to the party's numerical positionings. We receive a **correlation score**. Hypothetically, disproportional use of a *neutral* positioning could be used strategically to "hack" the recommender algorithm. Alternatively, parties might also exaggerate their position and indicate polarized positionings more often than their statements would suggest. 
 
-
-2026 | Benedikt Igl, Jannis Haendke, Tim Würfl<br />
-*Like our work? Drop us a message & let's chat about the next data project!*
-
 ---
 
-[^1] Monzel, M., Grünhage, T., & Reuter, M. (2025). Is issue voting solely based on issues? Latent factors of political ideology in response patterns of voting advice applications. Humanities and Social Sciences Communications, 12(1), 522. [https://doi.org/10.1057/s41599-025-04841-9](https://doi.org/10.1057/s41599-025-04841-9)
+2026 | Benedikt Igl, Jannis Haendke, Tim Würfl
+*Like our work? Drop us a message & let's chat about the next data project!*
 
-[^2] Lehmann, Pola / Franzmann, Simon / Al-Gaddooa, Denise / Burst, Tobias / Ivanusch, Christoph / Regel, Sven / Riethmüller, Felicia / Volkens, Andrea / Weßels, Bernhard / Zehnter, Lisa (2025): The Manifesto Data Collection. Manifesto Project (MRG/CMP/MARPOR). Version 2025a. Berlin: Wissenschaftszentrum Berlin für Sozialforschung (WZB) / Göttingen: Institut für Demokratieforschung (IfDem). [https://doi.org/10.25522/manifesto.mpds.2025a](https://doi.org/10.25522/manifesto.mpds.2025a)
+[^1]: Monzel, M., Grünhage, T., & Reuter, M. (2025). Is issue voting solely based on issues? Latent factors of political ideology in response patterns of voting advice applications. Humanities and Social Sciences Communications, 12(1), 522. [https://doi.org/10.1057/s41599-025-04841-9](https://doi.org/10.1057/s41599-025-04841-9)
 
-[^3] Bolte, F. (2025). qual-o-mat-data. JSON data from Wahl-O-Mat (Version 9a3a210) [Dataset]. GitHub. [https://github.com/gockelhahn/qual-o-mat-data](https://github.com/gockelhahn/qual-o-mat-data)
+[^2]: Lehmann, Pola / Franzmann, Simon / Al-Gaddooa, Denise / Burst, Tobias / Ivanusch, Christoph / Regel, Sven / Riethmüller, Felicia / Volkens, Andrea / Weßels, Bernhard / Zehnter, Lisa (2025): The Manifesto Data Collection. Manifesto Project (MRG/CMP/MARPOR). Version 2025a. Berlin: Wissenschaftszentrum Berlin für Sozialforschung (WZB) / Göttingen: Institut für Demokratieforschung (IfDem). [https://doi.org/10.25522/manifesto.mpds.2025a](https://doi.org/10.25522/manifesto.mpds.2025a)
 
-[^4] Reimers, N., & Gurevych, I. (2019). Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks (Version 1). arXiv. [https://doi.org/10.48550/arxiv.1908.10084](https://doi.org/10.48550/arxiv.1908.10084)
+[^3]: Bolte, F. (2025). qual-o-mat-data. JSON data from Wahl-O-Mat (Version 9a3a210) [Dataset]. GitHub. [https://github.com/gockelhahn/qual-o-mat-data](https://github.com/gockelhahn/qual-o-mat-data)
 
-[^5] Reimers, N., & Gurevych, I. (2020). Making Monolingual Sentence Embeddings Multilingual using Knowledge Distillation (Version 2). arXiv. [https://doi.org/10.48550/arxiv.2004.09813](https://doi.org/10.48550/arxiv.2004.09813)
+[^4]: Reimers, N., & Gurevych, I. (2019). Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks (Version 1). arXiv. [https://doi.org/10.48550/arxiv.1908.10084](https://doi.org/10.48550/arxiv.1908.10084)
+
+[^5]: Reimers, N., & Gurevych, I. (2020). Making Monolingual Sentence Embeddings Multilingual using Knowledge Distillation (Version 2). arXiv. [https://doi.org/10.48550/arxiv.2004.09813](https://doi.org/10.48550/arxiv.2004.09813)
